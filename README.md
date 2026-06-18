@@ -6,8 +6,11 @@
 
 **GitHub:** [`vgandhi1/factory-genius`](https://github.com/vgandhi1/factory-genius) · **Local path (workspace):** `factory-system-AI/factory-genius/`
 
+**🖥️ Live demo deck:** **[vgandhi1.github.io/factory-genius](https://vgandhi1.github.io/factory-genius)** — self-contained `presentation.html`, auto-deployed to GitHub Pages on each push.
+
 **Industry reference stack:** simulated **multimodal edge payloads** (thermal + optical summary + acoustic cues; optional **artifact refs** for thermal/RGB/spectrogram) → **MQTT** → **BM25 RAG** + optional **LLM text reasoning** → **technician dashboard** (preventive vs. breakdown guidance with cited manual excerpts). **Target brain:** centralized **VLM + audio/spectrogram** models on fused evidence + RAG (see [`docs/architecture/overview.md`](docs/architecture/overview.md)).
 
+[![Live demo deck](https://img.shields.io/badge/live_demo-GitHub_Pages-2563eb?style=for-the-badge&logo=github&logoColor=white)](https://vgandhi1.github.io/factory-genius)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-2563eb?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61dafb)](https://react.dev/)
@@ -32,7 +35,7 @@
 
 <br />
 
-*Product & architecture:* [`plan.md`](plan.md) · [`docs/architecture/overview.md`](docs/architecture/overview.md) · [`docs/COMPREHENSIVE-REPORT.md`](docs/COMPREHENSIVE-REPORT.md)
+*Product & architecture:* [`plan.md`](plan.md) · [`docs/architecture/overview.md`](docs/architecture/overview.md) · [`docs/COMPREHENSIVE-REPORT.md`](docs/COMPREHENSIVE-REPORT.md) · *Demo deck:* [`presentation.html`](presentation.html) ([live](https://vgandhi1.github.io/factory-genius))
 
 </div>
 
